@@ -1,0 +1,13 @@
+{
+    "MongoDB": {
+        "Host": "127.0.0.1",
+        "Port": 27017,
+        "Alias": "dbname"
+    },
+
+    "Bot-Info": {
+        "Prefix": "$>",
+        "Version": "Beta 1.0",
+        "Token": ""
+    }
+}
